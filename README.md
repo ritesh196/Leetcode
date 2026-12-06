@@ -166,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0097-interleaving-string](https://github.com/ritesh196/Leetcode/tree/master/0097-interleaving-string) |
 | [0118-pascals-triangle](https://github.com/ritesh196/Leetcode/tree/master/0118-pascals-triangle) |
 | [0131-palindrome-partitioning](https://github.com/ritesh196/Leetcode/tree/master/0131-palindrome-partitioning) |
+| [0132-palindrome-partitioning-ii](https://github.com/ritesh196/Leetcode/tree/master/0132-palindrome-partitioning-ii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ritesh196/Leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ritesh196/Leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ritesh196/Leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -212,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0097-interleaving-string](https://github.com/ritesh196/Leetcode/tree/master/0097-interleaving-string) |
 | [0127-word-ladder](https://github.com/ritesh196/Leetcode/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/ritesh196/Leetcode/tree/master/0131-palindrome-partitioning) |
+| [0132-palindrome-partitioning-ii](https://github.com/ritesh196/Leetcode/tree/master/0132-palindrome-partitioning-ii) |
 | [0165-compare-version-numbers](https://github.com/ritesh196/Leetcode/tree/master/0165-compare-version-numbers) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/ritesh196/Leetcode/tree/master/0211-design-add-and-search-words-data-structure) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ritesh196/Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
